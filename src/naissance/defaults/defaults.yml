@@ -4,7 +4,7 @@
 # No interactive prompts during execution.
 # ─────────────────────────────────────────────────────────────
 
-version: "2.0.0"
+version: "2.0.1"
 
 defaults_manifest_version: "1.0.0"
 

@@ -59,7 +59,7 @@ naissance horizon
 |     /  |/ / __ `/ / ___/ ___/ __ `/ __ \/ ___/ _ \
 |    / /|  / /_/ / (__  |__  ) /_/ / / / / /__/  __/
 |   /_/ |_/\__,_/_/____/____/\__,_/_/ /_/\___/\___/
-|                                        v2.0.0
+|                                        v2.0.1
 |
 |            Git Repository Genesis Utility
 ┼─────────────────────────────────────────────────────────────┼
@@ -140,7 +140,7 @@ All decisions (visibility, scaffold files, commit message) are driven by [`defau
 Edit `defaults.yml` next to the package to change defaults:
 
 ```yaml
-version: "2.0.0"
+version: "2.0.1"
 visibility: "private"          # "private" or "public"
 create_readme: true
 create_gitignore: true
