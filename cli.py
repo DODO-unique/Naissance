@@ -45,6 +45,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     )
 
     parser.add_argument(
+        "--name",
+        default=None,
+        help="Explicit name for the remote repository (overrides directory name).",
+    )
+
+    parser.add_argument(
         "--public",
         action="store_true",
         default=False,

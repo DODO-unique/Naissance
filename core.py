@@ -232,6 +232,11 @@ def run(args) -> None:
         args.repo_name,
         apath=args.apath,
     )
+
+    # --name overrides the directory-derived repo name
+    if args.name:
+        repo_name = args.name.strip()
+
     errors.success(f"Path resolved: {resolved_path}")
 
     # ── Determine visibility ──────────────────────────────────────────
