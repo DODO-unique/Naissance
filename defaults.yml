@@ -1,0 +1,23 @@
+# ─────────────────────────────────────────────────────────────
+# naissance — defaults.yml
+# All runtime decisions are driven by this file.
+# No interactive prompts during execution.
+# ─────────────────────────────────────────────────────────────
+
+version: "2.0.0"
+
+defaults_manifest_version: "1.0.0"
+
+# Remote repository visibility: "private" or "public"
+visibility: "private"
+
+# Scaffold files to create in new/empty repos
+create_readme: true
+create_gitignore: true
+
+# Whether to prompt for a repo description on gh repo create
+prompt_description: false
+
+# Git defaults
+default_branch: "main"
+initial_commit_message: "initial commit"
