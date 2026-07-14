@@ -1,2 +1,5 @@
 __pycache__
 idea.md
+dist/
+build/
+*.egg-info/
