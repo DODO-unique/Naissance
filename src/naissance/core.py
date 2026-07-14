@@ -49,7 +49,7 @@ def _detect_state(path: Path) -> DirState:
 
 def _load_defaults() -> dict:
     """Load defaults.yml from the package directory."""
-    defaults_path = Path(__file__).parent / "defaults.yml"
+    defaults_path = Path(__file__).parent / "defaults" / "defaults.yml"
 
     if not defaults_path.exists():
         errors.fail(f"defaults.yml not found at: {defaults_path}")
