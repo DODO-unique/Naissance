@@ -8,6 +8,7 @@ All decisions are driven by defaults.yml.
 import enum
 from pathlib import Path
 
+from importlib import resources
 import yaml
 
 from naissance import errors
@@ -49,7 +50,8 @@ def _detect_state(path: Path) -> DirState:
 
 def _load_defaults() -> dict:
     """Load defaults.yml from the package directory."""
-    defaults_path = Path(__file__).parent / "defaults" / "defaults.yml"
+    project_root = resources.files("naissance")
+    defaults_path = project_root.joinpath("defaults", "defaults.yml") 
 
     if not defaults_path.exists():
         errors.fail(f"defaults.yml not found at: {defaults_path}")
