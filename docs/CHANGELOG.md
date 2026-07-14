@@ -6,6 +6,16 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+# [2.0.1] - 2026-07-14
+
+2.0.0 build did not include defaults.yml.
+
+### FIXED
+- Add .yml in MANIFEST.in - By default build only reads python files- 
+- Load YAML resources with importlib.resources
+
+---
+
 ## [2.0.0] - 2026-07-14
 
 Complete rewrite from `repo_up.py` into a proper Python package.
