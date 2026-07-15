@@ -4,24 +4,20 @@
 
 Naissance creates both local and remote repositories in one shot. No context switching between terminal and browser — just run one command and your repo is alive.
 
-<!-- ![Naissance Demo](./docs/demo.gif) -->
+![Naissance Demo](./docs/media/naissance_demo.gif)
 
 
 ### Philosophy
 
 Naissance is meant to **get out of the way**. The goal is always to minimize friction between "I want a repo" and "the repo exists." No prompts, no decisions at runtime, no context switching. You type one command, naissance handles the rest, and you're already writing code. Every design choice should serve this principle.
 
-<!-- TODO: Add hero banner/screenshot here -->
-
+![Naissance Hero Banner](./docs/media/naissance_hero_banner.png)
 ---
 
 ## Installation
 
 ```bash
-# Clone and install
-git clone https://github.com/DODO-unique/Naissance.git
-cd Naissance
-pip install .
+pip install naissance
 ```
 
 ### Requirements 
@@ -47,38 +43,9 @@ naissance horizon
 # That's it. Local + remote, done.
 ```
 
-<!-- TODO: Add terminal recording / screenshot of output here -->
-<!-- ![Quick Start Output](./docs/quickstart.png) -->
-
 ### What happens
 
-```
-┼─────────────────────────────────────────────────────────────┼
-|       _   __      _
-|      / | / /___ _(_)_____________ _____  ________
-|     /  |/ / __ `/ / ___/ ___/ __ `/ __ \/ ___/ _ \
-|    / /|  / /_/ / (__  |__  ) /_/ / / / / /__/  __/
-|   /_/ |_/\__,_/_/____/____/\__,_/_/ /_/\___/\___/
-|                                        v2.0.1
-|
-|            Git Repository Genesis Utility
-┼─────────────────────────────────────────────────────────────┼
-
-  Birthing repository...
-
-  ✓ git found
-  ✓ gh authenticated
-  ✓ Path resolved: C:\Code\horizon
-  ✓ Directory created
-  ✓ GitHub repository created (private)
-  ✓ Git initialized
-  ✓ README.md
-  ✓ .gitignore
-  ✓ Initial commit
-  ✓ Pushed to main
-
-  ✨ horizon is alive.
-```
+![Quick Start Output](./docs/media/naissance_output.png)
 
 ---
 
