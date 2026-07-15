@@ -11,7 +11,7 @@ Naissance creates both local and remote repositories in one shot. No context swi
 
 Naissance is meant to **get out of the way**. The goal is always to minimize friction between "I want a repo" and "the repo exists." No prompts, no decisions at runtime, no context switching. You type one command, naissance handles the rest, and you're already writing code. Every design choice should serve this principle.
 
-![Naissance Hero Banner](./docs/media/naissance_hero_banner.png)
+![Naissance Hero Banner](./docs/media/hero_banner.png)
 ---
 
 ## Installation
